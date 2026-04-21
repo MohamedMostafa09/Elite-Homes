@@ -1,0 +1,297 @@
+:root{
+    --main-color : #9810fa;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+.my-nav {
+    box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px;
+}
+
+.my-nav .container {
+    max-width: 95%;
+}
+
+.my-nav .nav-link.active {
+    color: var(--main-color);
+    position: relative;
+}
+
+.my-nav .navbar-brand {
+    color: #1d293d;
+    line-height: 1.625rem;
+}
+
+.my-nav .nav-link {
+    color: #4F5663;
+    position: relative;
+    transition: 0.3s;
+    line-height: 1.5rem;
+    font-weight: 500;
+}
+
+.my-nav .nav-link.active::before {
+    width: 100%;
+}
+
+.my-nav .nav-link::before {
+    content: "";
+    width: 0;
+    height: 2px;
+    background-color: var(--main-color);
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    transition: 0.4s;
+}
+
+.my-nav .nav-link:hover {
+    color: var(--main-color);
+}
+
+.my-nav .nav-link:hover::before {
+    width: 100%;
+}
+
+.my-nav .dropdown-toggle::after {
+    display: none;
+}
+
+.my-nav .dropdown-toggle .down-row {
+    color: inherit;
+}
+
+.my-nav .dropdown-toggle:hover .down-row {
+    color: var(--main-color) !important;
+}
+.my-nav .dropdown-menu {
+    width: 75rem;
+    height: 100vh;
+    position: absolute;
+    left: -710px;
+}
+
+.my-nav .dropdown-menu .card-img {
+    max-width: 4rem;
+    height: 4rem;
+}
+
+.my-nav .dropdown-menu .card-img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.my-nav .dropdown-menu h4 {
+    font-size: .875rem;
+    padding: 0;
+    margin: 0;
+    margin-top: 5px;
+}
+
+.my-nav .dropdown-menu .feature-prop {
+    padding: .75rem;
+    transition: 0.4s;
+}
+
+.my-nav .dropdown-menu .feature-prop:hover {
+    background-color: #f9fafb;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.my-nav .dropdown-menu .prop-type a {
+    color: #314158;
+}
+
+.my-nav .dropdown-menu .prop-type {
+    transition: 0.4s;
+
+}
+
+.my-nav .dropdown-menu .prop-type a:hover {
+    color: var(--main-color);
+}
+
+.my-nav .dropdown-menu .popular-img {
+    max-width: 16.5rem;
+    height: 5rem;
+}
+
+.my-nav .dropdown-menu .popular-img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.my-nav .dropdown-menu .pop-location {
+    overflow: hidden;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.my-nav .dropdown-menu .pop-location::after {
+    content: "";
+    border-radius: 10px;
+    max-width: 16.5rem;
+    height: 5rem;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image: linear-gradient(rgba(98, 42, 165, 0.65),
+            rgba(98, 42, 165, 0.65));
+}
+
+.my-nav .dropdown-menu .pop-location:hover::after {
+    background: rgba(98, 42, 165, 0.75);
+}
+
+.my-nav .dropdown-menu .resources {
+    border-radius: .625rem;
+    padding: 1rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.my-nav .dropdown-menu .resources-circle {
+    width: 8.125rem;
+    height: 8.125rem;
+    transform: translate(50%, -50%);
+    opacity: 0.4;
+}
+
+.my-nav .dropdown-menu .resources-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-top: .3125rem;
+}
+
+.my-nav .dropdown-menu .resources-buying {
+    background-color: #f3e8ff;
+}
+
+.my-nav .dropdown-menu .resources-investment {
+    background-color: #d1fae5;
+}
+
+.my-nav .dropdown-menu .resources-market {
+    background-color: #e7f8ec;
+}
+
+.my-nav .dropdown-menu .content {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.my-nav .dropdown-menu .content.buying {
+    color: #7f22fe;
+}
+
+.my-nav .dropdown-menu .content.investment {
+    color: #00a63e;
+}
+
+.my-nav .dropdown-menu .content.market {
+    color: #9810fa;
+}
+
+.my-nav .dropdown-menu .resources p {
+    color: oklch(0.446 0.03 256.802);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.my-nav .dropdown-menu .resources h4 {
+    transition: 0.2s;
+}
+
+.my-nav .dropdown-menu .resources:hover {
+    cursor: pointer;
+}
+
+.my-nav .dropdown-menu .resources.buying-card:hover {
+    color: #7f22fe;
+}
+
+.my-nav .dropdown-menu .resources.investment-card:hover {
+    color: #00a63e;
+}
+
+.my-nav .dropdown-menu .resources.market-card:hover {
+    color: #9810fa;
+}
+
+.my-nav .dropdown-menu .buying-card {
+    border: .0313rem solid #f7f6fe;
+}
+
+.my-nav .dropdown-menu .buying-card:hover {
+    border: .0313rem solid #ddd6ff;
+}
+
+.my-nav .dropdown-menu .investment-card {
+    border: .0313rem solid #edfef3;
+}
+
+.my-nav .dropdown-menu .investment-card:hover {
+    border: .0313rem solid #b9f8cf;
+}
+
+.my-nav .dropdown-menu .market-card {
+    border: .0313rem solid #f9f4ff;
+}
+
+.my-nav .dropdown-menu .market-card:hover {
+    border: .0313rem solid #e9d4ff;
+}
+
+.resource-purple-light {
+    background-color: #f3e8ff;
+}
+
+.resource-green-light {
+    background-color: #dcfce7;
+}
+
+.my-nav .dropdown-menu .resources a i {
+    transition: 0.4s;
+}
+
+.my-nav .dropdown-menu .resources:hover a i {
+    transform: translateX(5px);
+}
+
+.my-nav .navbar-toggler {
+    border: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+.my-nav .navbar-toggler i {
+    color: #314158;
+
+    transition: 0.3s;
+}
+
+.my-nav .navbar-toggler:hover i {
+    color: var(--main-color);
+}
+
+.my-nav .navbar-toggler .close-icon {
+    display: none;
+}
+
+.my-nav .navbar-toggler[aria-expanded="true"] .menu-icon {
+    display: none;
+}
+
+.my-nav .navbar-toggler[aria-expanded="true"] .close-icon {
+    display: inline-block;
+}
